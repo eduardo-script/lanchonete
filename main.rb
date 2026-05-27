@@ -1,7 +1,9 @@
 require_relative "lib/util"
 require_relative "views/produto_view"
+require_relative "repositorios/produto_repositorio"
 
 tela = Util.new
+produto_repo = ProdutoRepositorio.new
 loop = true
 
 while loop
