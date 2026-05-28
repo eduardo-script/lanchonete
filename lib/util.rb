@@ -1,7 +1,6 @@
 require "io/console"
 
 class Util 
-
   def linha(largura)
     puts "=" * largura
   end

@@ -2,13 +2,13 @@ require_relative "../lib/produto"
 require_relative "../repositorios/produto_repositorio"
 
 class ProdutoView
-
   def initialize(repository)
     @repository = repository
   end
 
   def menu_produto
     p "1 - Listar Produtos | 2 - Adicionar Produto | 3 - Editar Produto | 4 - Excluir Produto"
+    p "Opcao: "
     opcao = gets.chomp.to_i
 
     case opcao
@@ -22,8 +22,7 @@ class ProdutoView
         p "Valor Produto R$: "
         preco = gets.chomp.to_f
 
-        @repository.add Produto.new titulo, preco
-        
+        @repository.add(Produto.new(titulo, preco)) 
       when 3
         p "Editar produto"
       when 4

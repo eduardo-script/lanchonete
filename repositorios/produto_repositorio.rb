@@ -2,7 +2,7 @@ class ProdutoRepositorio
   
   def initialize
     @produtos = []
-  end
+  end 
 
   def add produto
     @produtos.push produto
